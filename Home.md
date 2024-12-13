@@ -46,7 +46,6 @@ This command compiles the project, starts the development server, and automatica
 
 Here is the screenshot of the final output of the project:
 
-![image](https://github.com/user-attachments/assets/aabd3222-751a-45ee-a20f-1c7f185450c3)
-
+![image](https://github.com/user-attachments/assets/c14276b7-802e-4ea8-a729-5361c123b620)
 
 This was a simple project, aimed at familiarizing myself with AngularJS basics. No further complex features were implemented in this version.
